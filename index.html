@@ -1,0 +1,1184 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Our Class Memories ✨</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#f7f2ec;
+font-family:'Montserrat',sans-serif;
+overflow-x:hidden;
+color:#3f3a36;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.25),rgba(0,0,0,0.25)),
+url('background.jpg');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-box{
+backdrop-filter:blur(10px);
+background:rgba(255,255,255,0.15);
+padding:50px 35px;
+border-radius:30px;
+width:90%;
+max-width:650px;
+border:1px solid rgba(255,255,255,0.3);
+}
+
+.hero h1{
+font-family:'Cormorant Garamond',serif;
+font-size:68px;
+font-weight:600;
+color:white;
+letter-spacing:2px;
+}
+
+.hero p{
+margin-top:15px;
+font-size:15px;
+line-height:1.8;
+color:#f5f5f5;
+}
+
+.scroll{
+margin-top:30px;
+font-size:13px;
+letter-spacing:4px;
+color:white;
+animation:updown 2s infinite;
+}
+.music-note{
+display:block;
+margin-top:10px;
+font-size:11px;
+letter-spacing:2px;
+opacity:0.8;
+font-style:italic;
+}
+
+@keyframes updown{
+0%{transform:translateY(0);}
+50%{transform:translateY(10px);}
+100%{transform:translateY(0);}
+}
+
+.section{
+padding:90px 25px;
+max-width:1200px;
+margin:auto;
+}
+
+.title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.title h2{
+font-family:'Cormorant Garamond',serif;
+font-size:52px;
+font-weight:600;
+margin-bottom:10px;
+}
+
+.title p{
+font-size:14px;
+letter-spacing:2px;
+opacity:0.7;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:22px;
+justify-items:center;
+}
+
+.card{
+background:white;
+padding:12px 12px 45px;
+border-radius:8px;
+overflow:hidden;
+box-shadow:0 10px 24px rgba(0,0,0,0.10);
+transition:0.4s;
+position:relative;
+transform:rotate(-2deg);
+width:100%;
+max-width:280px;
+}
+
+.card:nth-child(even){
+transform:rotate(2deg);
+}
+
+.card:nth-child(3n){
+transform:rotate(-4deg);
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card img{
+width:100%;
+height:190px;
+object-fit:cover;
+border-radius:3px;
+}
+
+.video-wrap{
+display:flex;
+justify-content:center;
+align-items:center;
+margin-top:40px;
+}
+    
+    
+.caption{
+padding-top:18px;
+text-align:center;
+}
+
+.caption h3{
+font-family:'Cormorant Garamond',serif;
+font-size:28px;
+margin-bottom:8px;
+}
+
+.caption p{
+font-size:13px;
+line-height:1.7;
+opacity:0.8;
+}
+
+.memory-box{
+background:#efe6dd;
+padding:40px;
+border-radius:30px;
+line-height:2;
+font-size:15px;
+text-align:center;
+}
+
+.polaroid-wrap{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+align-items:center;
+gap:25px;
+margin:50px auto 0;
+width:100%;
+}
+
+.polaroid{
+background:white;
+padding:15px 15px 60px;
+width:230px;
+max-width:320px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+transform:rotate(-3deg);
+transition:0.4s;
+}
+
+.polaroid:nth-child(even){
+transform:rotate(3deg);
+}
+
+.polaroid:hover{
+transform:scale(1.05);
+}
+
+.polaroid img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.polaroid p{
+margin-top:18px;
+font-family:'Cormorant Garamond',serif;
+font-size:26px;
+text-align:center;
+}
+
+.music-btn{
+position:fixed;
+bottom:25px;
+right:25px;
+background:white;
+border:none;
+width:65px;
+height:65px;
+border-radius:50%;
+font-size:24px;
+box-shadow:0 5px 20px rgba(0,0,0,0.15);
+cursor:pointer;
+}
+
+.music-hint{
+position:fixed;
+bottom:98px;
+right:18px;
+background:rgba(255,255,255,0.92);
+padding:10px 14px;
+border-radius:18px;
+font-size:11px;
+line-height:1.6;
+max-width:160px;
+box-shadow:0 5px 18px rgba(0,0,0,0.08);
+animation:float 2s infinite;
+z-index:999;
+}
+
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-6px);}
+100%{transform:translateY(0);}
+}
+
+footer{
+padding:80px 20px;
+text-align:center;
+}
+
+footer h2{
+font-family:'Cormorant Garamond',serif;
+font-size:48px;
+margin-bottom:15px;
+}
+
+footer p{
+line-height:1.8;
+font-size:14px;
+opacity:0.75;
+}
+
+.closing-box{
+padding:20px;
+max-width:500px;
+width:100%;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+margin:auto;
+}
+
+.logo{
+width:170px;
+margin-bottom:10px;
+mix-blend-mode:multiply;
+}
+
+.closing-box h3{
+font-family:'Cormorant Garamond',serif;
+font-size:42px;
+margin-bottom:15px;
+letter-spacing:3px;
+}
+
+.closing-box p{
+line-height:2;
+font-size:14px;
+opacity:0.8;
+}
+
+.students-wrap{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:28px;
+margin-top:30px;
+padding-left:55px;
+padding-right:20px;
+}
+    
+.students-wrap{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:22px;
+justify-items:center;
+margin-top:40px;
+}
+
+.spotify-card.active{
+transform:scale(1.05);
+box-shadow:0 12px 30px rgba(29,185,84,0.35);
+}
+
+.spotify-card.active .spotify-progress::after{
+left:80%;
+transition:2s linear;
+}
+
+.spotify-card{
+background:#0f0f0f;
+width:180px;
+padding:12px;
+border-radius:32px;
+color:white;
+box-shadow:0 8px 24px rgba(0,0,0,0.15);
+transition:0.4s;
+overflow:hidden;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+}
+
+.students-wrap{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:55px;
+margin-top:30px;
+padding:0 40px;
+}
+
+.spotify-card:nth-last-child(-n+3){
+margin-left:-15px;
+margin-right:-15px;
+}
+    
+.spotify-card:nth-child(odd){
+transform:rotate(-2deg);
+}
+
+.spotify-card:nth-child(even){
+transform:rotate(2deg);
+}
+
+.spotify-card:nth-child(3n){
+transform:rotate(-4deg);
+}
+
+..students-wrap .spotify-card:last-child{
+margin-right:18px;
+}
+
+.students-wrap .spotify-card:nth-last-child(2){
+margin-left:18px;
+}
+
+.spotify-card:nth-child(odd){
+transform:rotate(-2deg);
+}
+
+.spotify-card:nth-child(even){
+transform:rotate(2deg);
+}
+
+.spotify-card:nth-child(3n){
+transform:rotate(-4deg);
+}
+
+.spotify-card:hover{
+transform:translateY(-8px) scale(1.03);
+}
+
+.spotify-card:hover{
+transform:translateY(-6px);
+}
+
+.spotify-top{
+width:55px;
+height:6px;
+background:white;
+border-radius:20px;
+margin:auto;
+margin-bottom:12px;
+opacity:0.9;
+}
+
+.spotify-cover{
+width:100%;
+height:190px;
+object-fit:cover;
+border-radius:18px;
+display:block;
+}
+
+.spotify-info{
+margin-top:12px;
+text-align:center;
+}
+
+.spotify-info p{
+font-size:11px;
+line-height:1.6;
+opacity:0.92;
+}
+
+.spotify-info span{
+display:block;
+margin-top:7px;
+font-size:10px;
+opacity:0.7;
+}
+
+.spotify-controls span{
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.spotify-controls span:hover{
+opacity:0.7;
+}
+
+.spotify-player{
+margin-top:14px;
+padding-top:10px;
+}
+
+.spotify-time{
+display:flex;
+justify-content:space-between;
+font-size:9px;
+opacity:0.7;
+margin-bottom:6px;
+}
+
+.spotify-progress{
+height:3px;
+background:#bdbdbd;
+border-radius:20px;
+position:relative;
+margin-bottom:12px;
+}
+
+.spotify-progress::after{
+content:'';
+position:absolute;
+width:10px;
+height:10px;
+background:white;
+border-radius:50%;
+top:-4px;
+left:38%;
+}
+
+.spotify-controls{
+display:flex;
+justify-content:center;
+gap:14px;
+font-size:18px;
+color:white;
+}
+
+.tap-note{
+margin-top:18px;
+font-size:12px;
+line-height:1.8;
+letter-spacing:1px;
+opacity:0.65;
+font-style:italic;
+}
+
+@media(max-width:700px){
+.hero h1{
+font-size:50px;
+}
+
+.title h2{
+font-size:40px;
+}
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<div class="hero-box">
+<h1>OUR MEMORIES</h1>
+<p>
+Bukan tentang seberapa lama kita bersama,
+
+ tapi tentang semua hal kecil yang akhirnya jadi kenangan paling berharga.
+</p>
+<div class="scroll">
+SCROLL ↓
+<br>
+
+<span class="music-note">
+turn on your volume 🎧
+</span>
+
+</div></div>
+</section>
+
+<section class="section">
+<div class="title">
+<h2>Moments</h2>
+<p>small pieces of our story</p>
+</div>
+
+<div class="gallery">
+
+<div class="card"><img src="foto1.jpg"><div class="caption"><h3>PAk IkI</h3><p>our Guru MYUSik, saking talentednya sampe kalo bikin band beliau semua yang pegang alat musiknya 🤟🎶 ✨</p></div></div>
+<div class="card"><img src="foto2.jpg"><div class="caption"><h3>Miss Nia</h3><p>our PK PM teacher, miss nia yang tiada hari tanpa keriting otak kita ngerjain soal mtk tapi tetap bahagia kalau lihat senyum beliau 🫶😉✨</p></div></div>
+<div class="card"><img src="foto3.jpg"><div class="caption"><h3>Mr Rian</h3><p>our pengisi kajian setiap hari jumat👳🏻, tiada hari tanpa main game🎮,and SPEEN WELL keramat🧟 ✨</p></div></div>
+<div class="card"><img src="foto4.jpg"><div class="caption"><h3>Miss Hikmah</h3><p>the aesthetic and creative teacher yang ide sama outfitnya gapernah gagal  dan yap banyak hikmah yang kita ambil dari kimia✨</p></div></div>
+<div class="card"><img src="IMG_8657.JPG"><div class="caption"><h3>Miss Arum</h3><p>Miss Arum, semanis namanya. 'menjadi jawa tulen bersama miss arum #injawawetrust 🫷' ✨</p></div></div>
+<div class="card"><img src="foto6.jpg"><div class="caption"><h3>Miss Fitria, Miss Listia, Miss Jannah</h3><p>Miss fitria yang selalu ceria (parTner our bapak achmed), Miss Listia, yg lahir waktu Indo DEMO, and Miss jannah, yang paling adem kayak namanya. miss jannah, miss listia, miss fitria as our umi, bunda, mami yang kompak banget dan kita sayangi (eak) 😙🫰✨</p></div></div>
+<div class="card"><img src="foto7.jpg"><div class="caption"><h3>Miss April</h3><p>miss april yang gaada sehari tanpa lari, panas-panasan, gedubrak-gedubruk main gamenya yang seru puoll 😮‍💨👏 ✨</p></div></div>
+<div class="card"><img src="IMG_8495.JPG"><div class="caption"><h3>Miss Aul</h3><p>our teacher PBM, PU, temennya miss put ini.. guru terupdate✨</p></div></div>
+<div class="card"><img src="foto9.jpg"><div class="caption"><h3>Miss Tasya</h3><p>yg kemarin baru nikah👰🏻‍♀️, tp kita gk di undang, si paling OOTD ✨</p></div></div>
+<div class="card"><img src="foto10.jpg"><div class="caption"><h3>Miss Fitri</h3><p>guru yang mungkin bakal kangen banget sama kita ☝🏻😆, PD dulu lah yaa✨</p></div></div>
+<div class="card"><img src="IMG_8419.JPG"><div class="caption"><h3>Miss Jihan, Mr SOnya</h3><p>si paling olahraga, jadi kangen TAWAF MIBS 🏃🏻‍♀️🏃🏻 ✨</p></div></div>
+<div class="card"><img src="foto12.jpg"><div class="caption"><h3>Mr Yaris</h3><p>our presiden, our panutan in MEGAIBS🫡 . 🗣️:"come on everybodieeh"✨</p></div></div>
+<div class="card"><img src="foto13.jpg"><div class="caption"><h3>Miss Putri</h3><p> guru yg selalu update terusss... nyaingin tiktok inimahh✨</p></div></div>
+<div class="card"><img src="foto14.jpg"><div class="caption"><h3>Mr Achmed</h3><p>our bapak kita dan khususnya guru favorit Vino. gk nyangka beliau juga bakal keluar mega, setelah lama menjadi penghuni tetap✨</p></div></div>
+<div class="card"><img src="foto15.jpg"><div class="caption"><h3>Mr Gatot</h3><p>Mr Gatot, our hacker yang super duper hacker,singkat saja, einsteinnya mega 👨‍🔬🧠 ✨</p></div></div>
+<div class="card"><img src="foto16.jpg"><div class="caption"><h3>Gen 2</h3><p>angkatan POLO BIRU💙 terakhir ✨</p></div></div>
+
+
+
+</div>
+</section>
+
+<section class="section">
+<div class="title">
+<h2>For Us</h2>
+<p>a little message before goodbye</p>
+</div>
+
+<div class="memory-box">
+Terima kasih buat semua tawa,
+ cerita absurd,
+ kerja kelompok yang ujungnya bercanda,
+ dan hari-hari yang bikin sekolah terasa lebih hidup.
+
+ <br><br>
+
+Mungkin nanti kita bakal sibuk dengan jalan masing-masing,
+ tapi sebagian dari kita akan selalu tinggal di ruang kelas itu.
+</div>
+
+<div class="polaroid-wrap">
+
+<div class="polaroid">
+<img src="foto20.jpeg">
+<p>best days</p>
+</div>
+
+<div class="polaroid">
+<img src="foto22.jpg">
+<p>our story</p>
+</div>
+
+<div class="polaroid">
+<img src="foto21.jpeg">
+<p>forever</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="title">
+</div>
+
+<div class="closing-box">
+
+<img src="logo.png" class="logo">
+
+<h3>ARTHAWIDYA</h3>
+
+<p>
+Not just a class,
+but a place full of stories,
+laughter,
+and people we'll always remember.
+</p>
+
+</div>
+
+</section>
+<section class="section">
+
+<div class="title">
+<h2>Our People</h2>
+<p>18 souls, one classroom ✨</p>
+
+<div class="tap-note">
+tap each spotify frame 🎵
+<br>
+every person has their own vibe.
+</div>
+
+</div>
+
+<div class="students-wrap">
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/2lQbISzRiJrHbchDuXComU?si=193fc68ad7de4549" target="_blank">
+<img src="s1.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-baran-<br>'si paling pagi masuk kelas'</p>
+<span>♪ Ya Jamalu-Nissa Sabyan</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+    
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/2uaZaTMbYE5KAk8gbdzBgW?si=c652ce3bb73c4d53" target="_blank">
+<img src="s2.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-pipuuy-<br>'si paling puitis'</p>
+<span>♪ HOWLING-XG</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/album/4a6NzYL1YHRUgx9e3YZI6I?si=9b7000f49a564ba5" target="_blank">
+<img src="s3.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-matheaa-<br>'si paling bandar meme'</p>
+<span>♪ The Life Of a Showgirl - Taylor Swift</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/0HiNUFD2ovdPC2p5tbnzCG?si=2b9722723ed846a9" target="_blank">
+<img src="s4.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-ju jun, kalo kata miss eva-<br>'si paling donatur'</p>
+<span>♪ Kita-Sheila on 7</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/5fVZC9GiM4e8vu99W0Xf6J?si=03ec885de3554347" target="_blank">
+<img src="s5.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-hayuuu-<br>'si paling kamus berjalan'</p>
+<span>♪ How To Save A Life - The Fray</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/37f4ITSlgPX81ad2EvmVQr?si=4d02982f8ede4cdc" target="_blank">
+<img src="s6.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-benybeny-<br>'si paling "pepaya"'</p>
+<span>♪ Fight Song-Rachel Platten</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/59dLtGBS26x7kc0rHbaPrq?si=21b18bdd519e4f2b" target="_blank">
+<img src="s7.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-Aurie-<br>'si paling nanya'</p>
+<span>♪ Nothin' on You - Bruno Mars</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/5NvOZCjZaGGGL597exlQWv?si=a6e0f7934e154b02" target="_blank">
+<img src="s8.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-kiki'un-<br>'si paling masya Allah'</p>
+<span>♪ Line without hook-Ricky Montgomery</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/02ePjHjIiszSYqeLykvpTN?si=df4aced042204adb">
+<img src="s9.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-Vanya-<br>'si paling pantun'</p>
+<span>♪ She's Electric-Oasis</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/0GfWxo8gFJKgQ96tBrq3qo?si=97f4daf4daed4c9e" target="_blank">
+<img src="s10.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-Atul-<br>'si paling hiumas'</p>
+<span>♪ Stuck-LANY</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/5CuadLKG6NJnI3zTfKaNk7?si=b311218683aa4416" target="_blank">
+<img src="s11.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-cahoy-<br>'si paling kepencet loud speaker'</p>
+<span>♪ Aku Ada Untukmu-Perunggu</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/3oL3XRtkP1WVbMxf7dtTdu?si=27b47fdaa615456f" target="_blank">
+<img src="s12.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-mihumihu-<br>'si paling sadboy n goyang catlin'</p>
+<span>♪ The One That Got Away-Katy Perry</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/4i4ArYpqtsA3MJ1k0o2dxq?si=1b27ee1f71264d24" target="_blank">
+<img src="s13.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-fiki-<br>'si paling admin'</p>
+<span>♪ If I Had A Gun... - Noel Gallagher's High Flying Birds</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/7aux5UvnlBDYlrlwoczifW?si=a2e59a4f4ea74fa5" target="_blank">
+<img src="s14.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-pinokio-<br>'si paling izin toilet'</p>
+<span>♪ Miko-Anamanaguchi, Hatsune Miku</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/6ORqU0bHbVCRjXm9AjyHyZ?si=2efd51653d9c4af0" target="_blank">
+<img src="s15.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-ustadz wawa-<br>'si paling ensiklopedia'</p>
+<span>♪ Good Riddance - Green Day</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/13ZiVkjad58eXSASbOFqwB?si=85d93b4e2cee490e" target="_blank">
+<img src="s16.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-bibit(suami nayeon)-<br>'si paling pendiam, rawrr'</p>
+<span>♪ The Road Not Taken-Hoyomix, Aimer</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/4t9R5rbtovdvya28uMODDz?si=e538f9ef705644b0" target="_blank">
+<img src="s17.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-shaz-<br>'si paling coqueet'</p>
+<span>♪ Toronto 2014 - Daniel Caesar</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="spotify-card" onclick="activateCard(this)"><div class="spotify-top"></div>
+<a href="https://open.spotify.com/intl-id/track/65EdwKrnL1wvCAY0bDFpf9?si=062b457c03984adb" target="_blank">
+<img src="s18.jpg" class="spotify-cover">
+</a>
+<div class="spotify-info">
+<p>-prabowo? ups sasaun-<br>'si paling mikir'</p>
+<span>♪ Untitled-Pamungkas</span>
+<div class="spotify-player">
+
+<div class="spotify-time">
+<span>0:10</span>
+<span>-3:36</span>
+</div>
+
+<div class="spotify-progress"></div>
+
+<div class="spotify-controls">
+<span>◀◀</span>
+<span>❚❚</span>
+<span>▶▶</span>
+</div>
+
+</div>
+</div>
+</div>
+
+
+
+
+</section>
+<footer>
+<h2>See You Again ✨</h2>
+<p>
+Tidak semua pertemuan bisa diulang,
+ tapi kenangannya akan selalu punya tempat.
+</p>
+</footer>
+
+<audio id="music" loop>
+<source src="music.mp3" type="audio/mp3">
+</audio>
+
+<div class="music-hint">
+tap this for the website soundtrack 🎧
+</div>
+<button class="music-btn" onclick="toggleMusic()">♫</button>
+
+<script>
+
+const music = document.getElementById('music');
+const videos = document.querySelectorAll('video');
+
+window.addEventListener('load', () => {
+
+music.volume = 0.6;
+
+const startMusic = () => {
+music.play().catch(() => {});
+document.removeEventListener('click', startMusic);
+};
+
+document.addEventListener('click', startMusic);
+
+});
+
+videos.forEach(video => {
+
+video.addEventListener('play', () => {
+music.pause();
+});
+
+video.addEventListener('pause', () => {
+music.play().catch(() => {});
+});
+
+video.addEventListener('ended', () => {
+music.play().catch(() => {});
+});
+
+});
+
+function toggleMusic(){
+
+if(music.paused){
+music.play();
+}else{
+music.pause();
+}
+
+}
+function activateCard(card){
+
+document.querySelectorAll('.spotify-card')
+.forEach(c => c.classList.remove('active'));
+
+card.classList.add('active');
+
+}
+
+</script>
+
+</body>
+</html>
+```
+
